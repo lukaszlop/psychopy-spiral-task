@@ -1,0 +1,6 @@
+psychopy
+numpy
+scipy
+pandas
+tables
+pyyaml

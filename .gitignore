@@ -1,0 +1,30 @@
+# Virtual env / Python cache
+venv/
+__pycache__/
+
+# Test / lint cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# PsychoPy / raporty pomocnicze
+ioData/
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+.eggs/
+
+# Cursor
+.cursor/
+
+# Prompt plan
+docs/prompt-plan.md
+
+# Results
+data/
